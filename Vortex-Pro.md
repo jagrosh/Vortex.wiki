@@ -14,7 +14,7 @@ Customizable Logs     |✔|✔
 99.9% Uptime          |✔|✔
 Raid Protection       |✔|✔
 Auto-Moderation       |✔|✔
-Priority Uptime       |❌|✔
+Priority Availability |❌|✔
 Filters               |❌|✔
 Voice Logs            |❌|✔
 Invite Lookup         |❌|✔
