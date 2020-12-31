@@ -21,6 +21,8 @@ Vortex's `>>clean` command supports many options and filters. Check out the page
 ### Managing Strikes
 Some servers may heavily utilize the strike system, and others may not. Check with an admin or the server owner on the preference for using or not using the strike system. Check out the [[Strikes]] page for a full explanation of how strikes work!
 
+### Utilizing Slowmode
+With Vortex, mods can set Discord's slowmode to values that aren't available in the normal client. They can also temporarily enable slowmode and let Vortex automatically turn it back off after the specified time. To enable slowmode, use `>>slowmode <time>`, where `<time>` is the delay between messages. For example, `>>slowmode 1s` enables 1-second slowmode, which normally isn't possible in the client. To enable slowmode temporarily, include a pipe (`|`) and an additional duration. For example, to enable 1-second slowmode for the next hour, you'd use `>>slowmode 1s | 1h`.
 
 ## 🔨 The Moderation Log
 The moderation log is a channel that keeps track of all moderator actions taken within the server. This log will track bans, unbans, softbans, timed bans, mutes, unmutes, timed mutes, kicks, cleaned messages, changes to the raid mode setting, and strikes, even if you don't use Vortex to perform the actions! When possible, make sure to provide reasons for all actions to keep the server organized!
