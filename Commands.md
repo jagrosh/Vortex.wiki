@@ -69,6 +69,8 @@ Checks how many strikes a user has, as well as their current mute and/or ban sta
 ### `>>reason [case number] <reason>`
 Edits a reason in the Moderation Log. If no case number is provided, Vortex will search the log for the most-recent case that has no provided reason.
 
+### `>>slowmode [time | OFF] | [duration]`
+Enables or disables slowmode in the current channel. The first time unit is the time between messages for the slowmode, and the duration is how long to keep slowmode enabled for. Ex `>>slowmode 5s` would enable 5-second slowmode, while `>>slowmode 5s | 30m` would enabled 5-second slowmode and turn it back off after 30 minutes.
 
 ## 📜 Settings Commands
 These commands control various Vortex settings. The Manage Server permission is needed to use these commands.
