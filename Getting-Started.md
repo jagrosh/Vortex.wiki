@@ -1,5 +1,15 @@
-## 🌀 Read This First
-Unless you already know how to use Vortex, then **Vortex is likely not the bot for you**. It takes some effort to learn to use Vortex efficiently, and very little support will be provided beyond the documentation in this wiki. If you've never used Vortex, consider searching for a different moderation bot on https://discord.bots.gg
+## 🌀 Is Vortex the right bot for your server?
+### Vortex is probably a useful bot for your server if:
+- ✅ Your server is active and needs automatic moderation
+- ✅ You want to give more power to your moderators
+- ✅ You need a long-term punishment management system
+### Vortex is probably NOT the right bot for your server if:
+- ❌ You don't already know how to use Vortex
+- ❌ You aren't able and willing to read this wiki to solve most problems
+- ❌ You don't fully trust your moderators
+- ❌ You and/or your mods don't have a solid understanding of English
+
+If any of the above apply, then Vortex will probably not be the best bot for your server, and you should consider searching on https://discord.bots.gg for a different moderation bot.
 
 ## 🌀 Requirements
 There are some light requirements to using Vortex. These requirements are in place to help save resources. Your server must meet all of the requirements below, or Vortex will automatically leave your server.
