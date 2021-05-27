@@ -2,9 +2,6 @@
 ## 🛡 What is Auto Moderation?
 Auto Moderation is Vortex keeping your server clean so you don't have to. It also keeps watch even when you're sleeping or away, and isn't susceptible to content that could crash or lag your client.
 
-## 🛡 Quick Setup
-To quickly start using the recommended set of automod features, simply run `>>setup automod`
-
 # Specific Features
 ## 🛡 Anti-Advertisement/Referral
 The anti-invite feature makes Vortex automatically delete invite links to other Discord servers. To begin using this feature, use the `>>antiinvite <strikes>` command. Replace `<strikes>` with the number of strikes that Vortex should assign the user for posting invite links. You can also prevent referral (and other malicious) links with the anti-referral system. This uses the same format, `>>antireferral <strikes>`.<br>
