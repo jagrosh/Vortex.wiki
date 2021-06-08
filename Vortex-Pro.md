@@ -17,6 +17,7 @@ Customizable Logs     |✔|✔|✔|✔
 Raid Protection       |✔|✔|✔|✔
 Auto-Moderation       |✔|✔|✔|✔
 Voice Logs            |❌|✔|✔|✔
+Server Logs           |❌|✔|✔|✔
 Invite Lookup         |❌|✔|✔|✔
 Separate Bot Option   |❌|❌|✔|✔
 Filters               |❌|❌|✔|✔
