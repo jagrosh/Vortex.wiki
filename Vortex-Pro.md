@@ -27,6 +27,8 @@ Avatar Logs           |❌|❌|❌|✔
 ## 🌟 Feature Overview
 ✔ **Voice Logs** show when users join, leave, and move voice channels within your server.
 
+✔ **Server Logs** show when users join or leave your server, or change usernames.
+
 ✔ **Invite Lookup** allows looking up guilds via an invite link or ID.
 
 ✔ **Separate Bot Option** allows Vortex Pro servers to add a separate bot account (the Vortex Pro bot) which reboots faster than the regular account.
