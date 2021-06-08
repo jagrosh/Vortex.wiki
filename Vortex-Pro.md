@@ -31,7 +31,7 @@ Avatar Logs           |❌|❌|❌|✔
 
 ✔ **Invite Lookup** allows looking up guilds via an invite link or ID.
 
-✔ **Separate Bot Option** allows Vortex Pro servers to add a separate bot account (the Vortex Pro bot) which reboots faster than the regular account.
+✔ **Separate Bot Option** allows Vortex Pro servers to add a separate bot account (the Vortex Pro bot) which reboots faster than the regular account. *Note: The Pro features are not tied to having the Vortex Pro bot! You can still use all the Pro features on the regular bot; having the Vortex Pro bot is just an additional option available to you!*
 
 ✔ **Filters** to provide very fine control of filtered content. You can set strike amounts for words, phrases, or regexes that you want filtered.
 
