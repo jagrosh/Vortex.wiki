@@ -1,6 +1,7 @@
 ---
 ---
-> # ⚠ Vortex Pro is not available yet!
+> # ⚠ Vortex Pro is in Early Access!
+> ## Currently, Vortex Pro is being limited to 25 servers. If you are interested, there may be a spot to subscribe [on my Patreon page](https://www.patreon.com/jagrosh)
 > ## If you'd like to be alerted when it becomes available, please join [my development server](https://invite.gg/jagrosh) and type `%roleme Vortex Updates` in a testing channel.
 ---
 ---
@@ -44,4 +45,4 @@ Avatar Logs           |❌|❌|❌|✔
 *And more features in the future...*
 
 ## 🌟 How much does Vortex Pro cost?
-Vortex Pro is not yet available. However, it will likely be a monthly subscription.
+Vortex Pro is currently in early-access and is limited to 25 total servers. At present, it costs $5 (USD) per server per month.
