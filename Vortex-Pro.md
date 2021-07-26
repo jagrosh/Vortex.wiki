@@ -1,8 +1,7 @@
 ---
 ---
-> # ⚠ Vortex Pro is in Early Access!
+> # ⚠ Vortex Pro is **available** in Early Access!
 > ## Currently, Vortex Pro is being limited to 25 servers. If you are interested, there may be a spot to subscribe [on my Patreon page](https://www.patreon.com/jagrosh)
-> ## If you'd like to be alerted when it becomes available, please join [my development server](https://invite.gg/jagrosh) and type `%roleme Vortex Updates` in a testing channel.
 ---
 ---
 ## 🌟 What is Vortex Pro?
