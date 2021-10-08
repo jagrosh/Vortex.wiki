@@ -9,20 +9,20 @@
 
 ## 🌟 What features does Vortex Pro provide?
 
-Feature | Vortex | Vortex Pro Lite | Vortex Pro | Vortex Experimental
+Feature | Vortex | Vortex Pro Lite | Vortex Pro
 ---:|:---:|:---:|:---:|:---:
-Moderation Suite      |✔|✔|✔|✔
-Customizable Logs     |✔|✔|✔|✔
-99.9% Uptime          |✔|✔|✔|✔
-Raid Protection       |✔|✔|✔|✔
-Auto-Moderation       |✔|✔|✔|✔
-Voice Logs            |❌|✔|✔|✔
-Server Logs           |❌|✔|✔|✔
-Invite Lookup         |❌|✔|✔|✔
-Separate Bot Option   |❌|❌|✔|✔
-Filters               |❌|❌|✔|✔
-Resolve Link Redirects|❌|❌|✔|✔
-Avatar Logs           |❌|❌|❌|✔
+Moderation Suite      |✔|✔|✔
+Customizable Logs     |✔|✔|✔
+99.9% Uptime          |✔|✔|✔
+Raid Protection       |✔|✔|✔
+Auto-Moderation       |✔|✔|✔
+Voice Logs            |❌|✔|✔
+Server Logs           |❌|✔|✔
+Invite Lookup         |❌|✔|✔
+Separate Bot Option   |❌|❌|✔
+Filters               |❌|❌|✔
+Resolve Link Redirects|❌|❌|✔
+Avatar Logs           |❌|❌|❌
 
 ## 🌟 Feature Overview
 ✔ **Voice Logs** show when users join, leave, and move voice channels within your server.
