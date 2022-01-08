@@ -51,4 +51,4 @@ If no Moderator role is set, Moderation commands can only be run if the user has
 Also, make sure to check out the [[Moderator Guide]] for helpful tips for moderating with Vortex!
 
 ### AutoMod
-For full information about the AutoMod and its features, check out the [[Auto-Moderation]] page. You can set the default automod settings using `>>setup automod`.
+For full information about the AutoMod and its features, check out the [[Auto-Moderation]] page. You will need to set up punishments before setting up AutoMod; see the [[Strikes]] page for more info.
