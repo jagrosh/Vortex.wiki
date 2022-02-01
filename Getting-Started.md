@@ -24,7 +24,7 @@ The first step is to make sure that Vortex is actually on your server! To add a 
 
 > ⚠ **Please read the requirements above this section; Vortex may automatically leave your server if it does not meet the requirements**
 
-**https://discordapp.com/oauth2/authorize?client_id=240254129333731328&permissions=500559086&scope=bot**
+**https://discordapp.com/oauth2/authorize?client_id=240254129333731328&permissions=500559086&scope=bot+applications.commands**
 
 If your server isn't listed, make sure you are correctly logged in by visiting https://discordapp.com/login
 
