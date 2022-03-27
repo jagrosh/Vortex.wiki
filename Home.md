@@ -8,7 +8,7 @@
 
 ## 🔨 [[Moderator Guide]]
 
-## 🚩 [[Strikes]]
+## 🚩 [[Strikes & Punishments|Strikes]]
 
 ## 🛡 [[Auto-Moderation]]
 
