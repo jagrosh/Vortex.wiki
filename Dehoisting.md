@@ -12,4 +12,4 @@ Andrew
 ```
 Dehoisting `+` would dehoist the top 3 names, as they all get sorted at or above `+`
 
-![ASCIITable](https://www.asciitable.com/index/asciifull.gif)
+![ASCIITable](https://www.asciitable.com/asciifull.gif)
