@@ -139,6 +139,9 @@ Sets the values to control and punish duplicate messages. `<strike threshold>` d
 ### `>>autodehoist <character | OFF>`
 Sets the character such that users setting their nickname (or username if they have no nickname) will be 'dehoisted,' or moved lower in the member list. This is useful for preventing people from using certain nicknames to put themselves higher in the member list.
 
+### `>>filter <add | remove | list> [arguments...]`
+Edits filters. Run `>>filter` by itself to see sub-commands.
+
 ### `>>resolvelinks <ON | OFF>`
 Enables or disables resolving links (redirect links) for invite and referral links. This feature is only available with [[Vortex Pro]].
 
